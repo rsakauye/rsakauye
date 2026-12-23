@@ -14,7 +14,7 @@
 
 I'm not a developer. I came to this from project management (I've held my PMP certification since 2018), and I build and run a team of AI agents. They have specialist roles, work with cloud coding agents, and open pull requests on GitHub. I write the brief, review the work, and approve it before anything ships.
 
-I consult on AI through [Velocity Research Studio Inc.](https://velocityresearchstudio.com), my small consulting and research studio for independent retailers and service businesses.
+I run [Velocity Research Studio Inc.](https://velocityresearchstudio.com), a small AI consulting and research studio for independent retailers and service businesses, and I'm open to senior program and project management roles.
 
 Before that, I spent 2013 to 2022 at Shopify, going from Office Manager to Facilities Manager, Junior Project Manager, and Project Operations Analyst in the PMO. Most of those roles were created because I spotted a gap and fixed it.
 
